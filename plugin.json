@@ -1,0 +1,17 @@
+{
+  "name": "api-nodejs-fastify-express-clean",
+  "displayName": "Clean Node.js Service Architecture with Fastify or Express (Kiến trúc Dịch vụ Node.js Sạch với Fastify hoặc Express)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-nodejs-fastify-express-clean",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Clean Node.js Service Architecture with Fastify or Express | Kiến trúc Dịch vụ Node.js Sạch với Fastify hoặc Express - Tổ chức dịch vụ backend Node.js/TypeScript dễ bảo trì và thông",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-nodejs-fastify-express-clean (Kiến trúc Dịch vụ Node.js Sạch với Fastify hoặc Express) to my current task",
+    "Validate inputs and checklist for api-nodejs-fastify-express-clean"
+  ]
+}
